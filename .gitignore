@@ -1,0 +1,3 @@
+# Ignorar archivos temporales del sistema
+# los **/ es para decir que es en cualquier subcarpeta de la carpeta raiz
+**/archivo\ ignorado.txt
