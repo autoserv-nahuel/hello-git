@@ -1,3 +1,3 @@
-print   ("NUEVO hello Git para VER EL TEMA DE DIFF 2")
+print   ("GitHub desde casa a servidor")
 
 print   ("aca arranca todo")
